@@ -2,6 +2,8 @@
 
 **Periodic Table Explorer** is an interactive Java console application designed to help users explore, search, and test their knowledge of the periodic table. I developed this project in my junior year of high school (11th grade) during Spring 2023 as part of my **IB Computer Science Internal Assessment (IA)** for the **Standard Level (SL)** course.
 
+[![Try it on Coding Rooms](https://img.shields.io/badge/try%20it-Coding%20Rooms-00ADBC)](https://app.codingrooms.com/w/Yxexan1LM35u) ![IB Computer Science, Spring 2023](https://img.shields.io/badge/IB%20Computer%20Science-Spring%202023-6E40C9) ![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white) [![Latest release](https://img.shields.io/github/v/release/TheAbubakrAbu/Periodic-Table-Explorer?color=0D96F6)](https://github.com/TheAbubakrAbu/Periodic-Table-Explorer/releases/latest) [![License: MIT](https://img.shields.io/github/license/TheAbubakrAbu/Periodic-Table-Explorer?color=97CA00)](LICENSE)
+
 My class was the first at our school to take IB Computer Science, making us the "test group." As the pilot group, we faced challenges such as limited resources and preparation time for both students and our teacher. Despite these challenges, I earned an **A** in the class and achieved the highest score in the class—a **6/7** on the IB Computer Science SL exam.
 
 **[Try the Periodic Table Explorer on Coding Rooms](https://app.codingrooms.com/w/Yxexan1LM35u)**
